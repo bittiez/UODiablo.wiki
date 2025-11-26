@@ -2,7 +2,7 @@
 
 
 ## Type `[xmladd`
-![Screenshot 2023-12-22 113000.png](https://bitbucket.org/repo/57X8yjd/images/182155083-Screenshot%202023-12-22%20113000.png)
+<img width="213" height="511" alt="image" src="https://github.com/user-attachments/assets/826a690b-29d7-4b66-b5d8-24b55df6a59e" />
 
 ### You want to make sure Home range and Spawn range are appropriate
 
